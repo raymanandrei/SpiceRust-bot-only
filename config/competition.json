@@ -1,0 +1,7 @@
+{
+  "_comment": "Overrides for competition day. Fill in what organizers announce. Set game.playingTicksConfirmed=true ONLY after organizers confirm playingTicks (then the bot trusts T and learns the contract-duration fraction from the free probe). URL and key come from .env.",
+  "game": {
+    "playingTicks": 500,
+    "playingTicksConfirmed": false
+  }
+}

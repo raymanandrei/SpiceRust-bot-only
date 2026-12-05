@@ -1,0 +1,14 @@
+{
+  "name": "simun",
+  "version": "1.0.0",
+  "description": "SIMUN - Strategic Inference & Market-Utility Negotiator (SpiceRush bot)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/main.mjs",
+    "report": "node tools/report.mjs"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "server": {
+    "url": "http://localhost:8080",
+    "apiKey": "",
+    "requestTimeoutMs": 4000,
+    "displayName": null
+  },
+  "game": {
+    "playingTicks": 500,
+    "tickIntervalMs": 2000,
+    "demandPerCustomer": 1.5,
+    "demandElasticityK": 3,
+    "fulfillmentTarget": 0.8,
+    "fulfillmentRewardScale": 0.02,
+    "stockoutPenaltyScale": 0.05,
+    "ratingDeltaScale": 0.05,
+    "minRating": 0.5,
+    "maxRating": 5,
+    "contractCancelPenaltyPercent": 20,
+    "maxContractDurationFraction": 0.1,
+    "playingTicksConfirmed": false
+  },
+  "auction": {
+    "enabled": true,
+    "skipFirstRound": true,
+    "capFractionNoStore": 0.6,
+    "valueHaircut": 0.85,
+    "reserveDurationTicks": 8,
+    "reserveSafety": 1.2,
+    "minReserve": 6000,
+    "selectTopFraction": 0.5,
+    "mustWinRoundsFraction": 0.4,
+    "mustWinSlack": 3,
+    "jitterMax": 37,
+    "initialMarginMs": 150,
+    "minMarginMs": 30,
+    "maxMarginMs": 1500,
+    "probeOnTimeStepMs": 15,
+    "probeLateStepMs": 75,
+    "probeEnabled": true,
+    "mustWinEarlyBidSec": 2.5,
+    "useGBid": true,
+    "playingPollMs": 50,
+    "activityWindow": 8,
+    "useSoftG": true,
+    "refFraction": 0.15,
+    "minRelValue": 0.75,
+    "minBidScale": 0.3,
+    "valueExponent": 1.5,
+    "decisionDelayMs": 120,
+    "slotSlackMs": 40
+  },
+  "supply": {
+    "bufferFraction": 0.15,
+    "minDuration": 4,
+    "cashFractionForDuration": 0.5,
+    "tick0Premium": 2,
+    "maxSlicesPerOrder": 3,
+    "minSliceUnits": 5,
+    "queueTimeoutTicks": 2,
+    "minRemainingTicksToSign": 3,
+    "cashFloor": 500,
+    "overflowCancelFraction": 0.1,
+    "biasUp": 0.05,
+    "biasMax": 2,
+    "biasMin": 0.6,
+    "biasAlpha": 0.3,
+    "overflowPersistTicks": 3
+  },
+  "pricing": {
+    "mode": "mpc",
+    "mpcEveryTicks": 10,
+    "priceStep": 1,
+    "investPhases": [
+      0,
+      10,
+      20,
+      40,
+      80,
+      160
+    ],
+    "allowInvestPhase": true,
+    "reactiveBeta": 0.3,
+    "toleranceUnits": 2,
+    "recoveryStep": 1,
+    "minMarginOverCost": 1
+  },
+  "verify": {
+    "emaAlpha": 0.2,
+    "revenueRelErrThreshold": 0.15,
+    "ratingErrThreshold": 0.001,
+    "divergeTicks": 3,
+    "safeModeAfterTicks": 5,
+    "safeModeExitTicks": 10,
+    "streamWatchdogMs": 20000
+  },
+  "log": {
+    "dir": "runs",
+    "console": "info",
+    "leaderboardEveryTicks": 10,
+    "autoReport": true
+  }
+}
